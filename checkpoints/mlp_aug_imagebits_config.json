@@ -1,0 +1,14 @@
+{
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-06,
+  "name": "mlp_aug_imagebits",
+  "model": "mlp",
+  "augmentation": true,
+  "description": "MLP with augmentation",
+  "dataset": "imagebits",
+  "model_params": 14291722
+}

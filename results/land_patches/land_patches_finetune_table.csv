@@ -1,0 +1,5 @@
+Model,Fine-tuned (Test),From Scratch (Test),Improvement,Fine-tuning Better
+deepconvnet_bn_no_aug,79.0,84.63,-5.63,No
+deepconvnet_bn_aug,83.84,84.73,-0.89,No
+seresnet_no_aug,89.26,91.07,-1.81,No
+seresnet_aug,92.56,88.73,3.83,Yes

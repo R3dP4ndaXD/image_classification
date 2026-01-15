@@ -1,0 +1,15 @@
+{
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-06,
+  "name": "mlp_no_aug_land_patches",
+  "model": "mlp",
+  "augmentation": false,
+  "description": "MLP without augmentation",
+  "dataset": "land_patches",
+  "img_size": 96,
+  "model_params": 14291722
+}

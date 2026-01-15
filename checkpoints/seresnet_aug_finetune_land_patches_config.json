@@ -1,0 +1,25 @@
+{
+  "epochs": 50,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-07,
+  "name": "seresnet_aug_finetune_land_patches",
+  "model": "seresnet",
+  "augmentation": true,
+  "layers": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "pretrained_checkpoint": "seresnet_aug_imagebits_best.pth",
+  "source_dataset": "imagebits",
+  "target_dataset": "land_patches",
+  "resize_to": 96,
+  "freeze_backbone": false,
+  "description": "Fine-tune SE-ResNet with augmentation from Imagebits to Land Patches",
+  "dataset": "land_patches",
+  "model_params": 11261002
+}

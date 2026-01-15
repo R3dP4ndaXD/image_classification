@@ -1,0 +1,18 @@
+{
+  "epochs": 30,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-06,
+  "name": "deepconvnet_bn_aug_scratch_land_patches",
+  "model": "deepconvnet",
+  "batch_norm": true,
+  "augmentation": true,
+  "pretrained_checkpoint": null,
+  "target_dataset": "land_patches",
+  "resize_to": 96,
+  "description": "Train DeepConvNet (BN) with augmentation from scratch on Land Patches (96x96)",
+  "dataset": "land_patches",
+  "model_params": 326042
+}

@@ -1,0 +1,15 @@
+{
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-06,
+  "name": "deepconvnet_bn_no_aug_imagebits",
+  "model": "deepconvnet",
+  "batch_norm": true,
+  "augmentation": false,
+  "description": "DeepConvNet with BatchNorm, no augmentation",
+  "dataset": "imagebits",
+  "model_params": 326042
+}

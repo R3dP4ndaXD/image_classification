@@ -1,0 +1,23 @@
+{
+  "epochs": 30,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-06,
+  "name": "seresnet_aug_scratch_land_patches",
+  "model": "seresnet",
+  "augmentation": true,
+  "layers": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "pretrained_checkpoint": null,
+  "target_dataset": "land_patches",
+  "resize_to": 96,
+  "description": "Train SE-ResNet with augmentation from scratch on Land Patches (96x96)",
+  "dataset": "land_patches",
+  "model_params": 11261002
+}

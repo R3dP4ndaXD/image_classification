@@ -1,0 +1,7 @@
+Model,Best Val Acc,Final Train Acc,Final Val Acc,Final Train Loss,Final Val Loss,Final Train F1,Final Val F1,Test Acc,Test F1
+deepconvnet_bn_aug,72.94,80.27,72.5,0.5598,0.8042,0.8,0.72,73.52,0.73
+seresnet_aug,83.19,95.08,82.94,0.1521,0.5269,0.95,0.83,83.82,0.84
+mlp_aug,51.38,48.59,51.12,1.4177,1.3646,0.48,0.5,49.82,0.49
+deepconvnet_bn_no_aug,62.62,100.0,62.06,0.0028,1.6922,1.0,0.62,62.64,0.63
+mlp_no_aug,46.62,96.48,45.19,0.1323,1.9888,0.96,0.45,43.72,0.44
+seresnet_no_aug,75.31,100.0,75.06,0.0009,1.0272,1.0,0.75,74.24,0.74

@@ -1,0 +1,20 @@
+{
+  "epochs": 50,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "min_lr": 1e-07,
+  "name": "deepconvnet_bn_aug_finetune_frozen_land_patches",
+  "model": "deepconvnet",
+  "batch_norm": true,
+  "augmentation": true,
+  "pretrained_checkpoint": "deepconvnet_bn_aug_imagebits_best.pth",
+  "source_dataset": "imagebits",
+  "target_dataset": "land_patches",
+  "resize_to": 96,
+  "freeze_backbone": true,
+  "description": "Fine-tune DeepConvNet (BN) with augmentation and frozen backbone from Imagebits to Land Patches",
+  "dataset": "land_patches",
+  "model_params": 2570
+}

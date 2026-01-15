@@ -1,0 +1,5 @@
+Model,With Augmentation (Test),Without Augmentation (Test),Improvement,Improvement %
+deepconvnet_bn,73.52,62.64,10.88,+10.88%
+seresnet,83.82,74.24,9.58,+9.58%
+mlp,49.82,43.72,6.1,+6.10%
+deepconvnet_no_bn,55.74,52.3,3.44,+3.44%
